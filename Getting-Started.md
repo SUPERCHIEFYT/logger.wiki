@@ -1,0 +1,1 @@
+- Install the needed stuff under `Selfhost: Starter`
